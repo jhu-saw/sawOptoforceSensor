@@ -58,9 +58,17 @@ to decouple the measurements and extract the forces. The software component supp
 the JSON file specifies the correct `cal-matrix` and you specify where the forces are applied by invoking
 the `SetLength` write command.
 
+## License
+
+You may use the SAW-authored code under either the [MIT License](LICENSE) or the
+[CISST Software License Agreement](LICENSE-CISST), at your option.
+`LicenseRef-CISST` in source headers refers to `LICENSE-CISST`.
+
+The [SPI manual](manual/optoforce-spi.pdf) is an OptoForce Ltd. document.
+Its redistribution terms are undocumented in this checkout.
+
 ## Links
 
- * License: http://github.com/jhu-cisst/cisst/blob/master/license.txt
  * JHU-LCSR software: http://jhu-lcsr.github.io/software/
  
 ## Dependencies
