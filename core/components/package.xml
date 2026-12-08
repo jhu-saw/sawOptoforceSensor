@@ -5,7 +5,8 @@
   sawOptoforceSensor
   </description>
   <maintainer email="pkaz@jhu.edu">Peter Kazanzides</maintainer>
-  <license>cisst</license>
+  <license>MIT</license>
+  <license>LicenseRef-CISST</license>
   <url>https://github.com/jhu-saw/sawOptoforceSensor</url>
 
   <build_depend>cisst</build_depend>
